@@ -1,0 +1,49 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header {
+    position: sticky;
+    top: 0;
+}
+.header-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+.header-container .logo {
+    color: rgb(255, 148, 7);
+    font-size: larger;
+    font-weight: 500;
+    transition: transform 0.3s;
+}
+.header-container .logo:hover {
+    transform: translateY(-3px);
+}
+
+
+
+
+
+/* Working on the main page partion container */
+.main-partition-container {
+    display: flex;
+    flex-direction: row;
+    width: 100vw;
+}
+
+.main-partition-container .bot-reply {
+    border: 2px black solid;
+    width: 60vw;
+    height: 80vh;
+    box-sizing: border-box;
+}
+
+.main-partition-container .document-display {
+    border: 2px black solid;
+    width: 40vw;
+    height: 80vh;
+    box-sizing: border-box;
+}
